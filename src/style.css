@@ -6,6 +6,17 @@
 
 body {
     font-family: 'Slabo 13px', serif;
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+.quiz-card {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+}
+
+.answers {
+    border-color: #4b5563;
 }
 
 h1 {
@@ -25,14 +36,22 @@ h3 {
 }
 
 .answers a:hover {
-    @apply text-gray-500;
+    color: #93c5fd;
+}
+
+.answers a:focus-visible,
+.btn:focus-visible {
+    outline: 2px solid #93c5fd;
+    outline-offset: 4px;
 }
 
 .btn {
     @apply px-6 py-3 shadow-md rounded-md m-6;
+    background-color: #374151;
+    color: #f9fafb;
 }
 
 .btn:hover {
-    @apply bg-gray-100;
+    background-color: #4b5563;
 }
 
